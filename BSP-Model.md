@@ -12,7 +12,7 @@ An important part of a BSP algorithm is the associated cost function. To this en
 
 An **h**-relation is a superstep in which each processor sends or receives a maximum of **h** words of data. We commonly denote with **p** the id of a processor such that we can write for the **h**-relation:
 
-    h = max_p max { (h_p)_sent, (h_p)_received
+    h = max_p { max { (h_p)_sent, (h_p)_received } | each processor p }
 
 Where h_p denotes the number of words received or sent by processor p. Similarly we define the work **w** done in a superstep as the maximum number of flops (*flo*ating *p*oint operation*s*) performed by all processors. Finally we define the latency **l** of a superstep as the fixed constant overhead, used primarily to account for the barrier synchronisation. The values for g and l are computer-specific constants that are found emperically. The values for w and h are superstep specific and commonly obtained analytically.
 
