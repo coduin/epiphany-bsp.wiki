@@ -8,6 +8,6 @@ This library (eBSP) provides an implementation of the model on top of the Epipha
 * [BSP Model][2]
 * [API Reference][3]
 
-[1]: buurlage-wits/epiphany-bsp/wiki/Getting-Started    "Wiki: Getting Started"
-[2]: buurlage-wits/epiphany-bsp/wiki/BSP-Model          "Wiki: BSP Model"
-[3]: buurlage-wits/epiphany-bsp/wiki/API-Reference      "Wiki: API Reference"
+[1]: Getting-Started    "Wiki: Getting Started"
+[2]: BSP-Model          "Wiki: BSP Model"
+[3]: API-Reference      "Wiki: API Reference"
