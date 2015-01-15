@@ -22,7 +22,7 @@ int main(int argc, char** argv)
 }
 ```
 
-For details on the function we refer to the [API Reference](API-Reference). In short, we initialize the BSP system and run the Epiphany program on all cores. As an example we read an integer from the on-core memory of the core with processor id 0. The contents of a minimal Epiphany program look like this:
+For details on the functions we refer to the [API Reference](API-Reference). In short, we initialize the BSP system and run the Epiphany program on all cores. As an example we read an integer from the on-core memory of the core with processor id 0. The contents of a minimal Epiphany program look like this:
 
 ```C
 #include <e_bsp.h>
