@@ -3,7 +3,7 @@
 ### Summary
 
  ```C
-void ebsp_write(int pid, void* src, off_t dst, int bytes);
+void ebsp_write(int pid, void* src, off_t dst, int nbytes);
 ```
 
 This writes data from the host processor to the co-processor. This can be useful for distributing initial data, or when dividing work between the host and the Epiphany.
@@ -13,7 +13,7 @@ This writes data from the host processor to the co-processor. This can be useful
  *  `pid`: The identifier of the receiving core.
  *  `src`: A pointer to the source of the data to write from.
  *  `dst`: The destination to write to, local to the receiving core. (e.g. `0x2000`)
- *  `bytes`: Amount of data to write in bytes.
+ *  `nbytes`: Amount of data to write in bytes.
 
 ### Example
 
