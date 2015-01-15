@@ -1,9 +1,9 @@
-> [Wiki](Home) ▸ [API Reference](API Reference) ▸ **`bp_begin`**
+> [Wiki](Home) ▸ [API Reference](API Reference) ▸ **`ebsp_write`**
 
 ### Summary
 
  ```C
-void co_write(int pid, void* src, off_t dst, int bytes);
+void ebsp_write(int pid, void* src, off_t dst, int bytes);
 ```
 
 This writes data from the host processor to the co-processor. This can be useful for distributing initial data, or when dividing work between the host and the Epiphany.
