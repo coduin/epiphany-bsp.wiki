@@ -12,9 +12,9 @@ Initializes the BSP system. This function sets up all the BSP variables and load
 
 ### Parameters
 
- *  e_name: A string containing the name of the eBSP program.
- *  argc: An integer containing the number of input arguments.
- *  argv: An array of strings containg the input flags.
+ *  `e_name`: A string containing the name of the eBSP program.
+ *  `argc`: An integer containing the number of input arguments.
+ *  `argv`: An array of strings containg the input flags.
 
 ### Returns
 
