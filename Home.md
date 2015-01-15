@@ -6,8 +6,10 @@ This library (eBSP) provides an implementation of the model on top of the Epipha
 
 * [Getting Started][1]
 * [BSP Model][2]
-* [API Reference][3]
+* [Minimal Example][3]
+* [API Reference][4]
 
 [1]: Getting-Started    "Wiki: Getting Started"
-[2]: BSP-Model          "Wiki: BSP Model"
-[3]: API-Reference      "Wiki: API Reference"
+[2]: Minimal-Example    "Wiki: Minimal Example"
+[3]: BSP-Model          "Wiki: BSP Model"
+[4]: API-Reference      "Wiki: API Reference"
