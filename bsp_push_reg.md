@@ -1,0 +1,33 @@
+> [Wiki](Home) ▸ [API Reference](API Reference) ▸ **`bsp_end`**
+
+### Summary
+
+ ```C
+int bsp_push_reg(const void* variable, const int nbytes)
+```
+
+Registers a new variable to the BSP system. Only one registration is allowed in any superstep, and a registration should always be followed by a call to [`bsp_sync`](bsp_sync).
+
+### Parameters
+
+ * `variable`: The (local) memory location of the variable.
+ * `nbytes`: The size of the variable in bytes.
+
+### Returns
+
+ *  `flag`: An integer indicating whether the function finished executing correctly.
+
+### Example
+
+```C
+int main(int argc, char** argv)
+{
+    int* a = (int*)0x4000;
+    bsp_push_reg(a, sizeof(int));
+    bsp_sync();
+    ...
+    bsp_end();
+
+    return 0;
+}
+```
