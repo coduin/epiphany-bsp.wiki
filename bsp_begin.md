@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [API Reference](API Reference) ▸ **`bp_begin`**
+> [Wiki](Home) ▸ [API Reference](API Reference) ▸ **`bsp_begin`**
 
 ### Summary
 
