@@ -24,5 +24,3 @@ int main(int argc, char** argv)
     return 0;
 }
 ```
-
-This sets up the BSP system to run on all available cores.
