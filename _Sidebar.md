@@ -1,8 +1,8 @@
 ## [Home](Home)
 
-[Getting Started](bsp_init)  
-[Minimal Example](bsp_begin)  
-[BSP Model](bsp_end)  
+[Getting Started](Getting-Started)  
+[Minimal Example](Minimal-Example)  
+[BSP Model](BSP-Model)  
 
 ## [API Reference](API-Reference)
 
