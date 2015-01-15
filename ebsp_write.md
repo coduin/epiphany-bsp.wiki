@@ -24,7 +24,7 @@ int main(int argc, char** argv)
     bsp_begin(bsp_nprocs());
 
     int a = 12345;
-    e_write(0, &a, (void*)0x2000, sizeof(int));
+    ebsp_write(0, &a, (void*)0x2000, sizeof(int));
 
     ...
 
