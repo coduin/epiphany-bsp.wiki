@@ -3,8 +3,8 @@
 ### Summary
 
  ```C
-void co_write(int pid, void* src, off_t dst, int bytes);`
-``
+void co_write(int pid, void* src, off_t dst, int bytes);
+```
 
 This writes data from the host processor to the co-processor. This can be useful for distributing initial data, or when dividing work between the host and the Epiphany.
 
@@ -31,5 +31,3 @@ int main(int argc, char** argv)
     return 0;
 }
 ```
-
-This sets up the BSP system to run on all available cores.
