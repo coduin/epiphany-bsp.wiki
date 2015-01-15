@@ -12,8 +12,7 @@
 [bsp_pid](bsp_pid)  
 [bsp_nprocs](bsp_nprocs)  
 [bsp_sync](bsp_sync)  
-[bsp_push_reg](bsp_push_reg)  
-[bsp_put](bsp_put)  
+[bsp_push_reg](bsp_push_reg)
 [bsp_hpput](bsp_hpput)  
 [bsp_time](bsp_time)  
   
