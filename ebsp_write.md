@@ -3,7 +3,7 @@
 ### Summary
 
  ```C
-void ebsp_write(int pid, void* src, off_t dst, int nbytes);
+void ebsp_write(int pid, void* src, void* dst, int nbytes);
 ```
 
 This writes data from the host processor to the co-processor. This can be useful for distributing initial data, or when dividing work between the host and the Epiphany.
