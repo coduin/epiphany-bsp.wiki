@@ -16,7 +16,7 @@ An **h**-relation is a superstep in which each processor sends or receives a max
 
 Where h_p denotes the number of words received or sent by processor p. Similarly we define the work **w** done in a superstep as the maximum number of flops (*flo*ating *p*oint operation*s*) performed by all processors. Finally we define the latency **l** of a superstep as the fixed constant overhead, used primarily to account for the barrier synchronisation. The values for g and l are computer-specific constants that are found emperically. The values for w and h are superstep specific and commonly obtained analytically. The total BSP cost associated to a BSP algorithm is:
 
-    sum_{supersteps i} (w_i + g * h_i + l)
+    T = sum_{supersteps i} (w_i + g * h_i + l)
 
 The BSP model has gained significant interest in the last couple of years. Most notably because Google has adopted the model and has developed some technologies based on BSP such as MapReduce and Pregel. The standard for BSP implementations is BSPlib which will be discussed in more detail when we introduce the library later in this report. Modern implementations of the BSP model include BSPonMPI, which simulates the BSP model on top of MPI, and MulticoreBSP, which provides a BSP implementation for shared-memory multi-core computers.
 
