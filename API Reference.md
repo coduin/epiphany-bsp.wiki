@@ -9,13 +9,13 @@
 * [`bsp_nprocs`](bsp_nprocs) - Returns the number of processors available or in use.         
 * [`bsp_sync`](bsp_sync) - Denotes the end of a superstep, performs all staged communication.
 * [`bsp_push_reg`](bsp_push_reg) - Registers a new variable to the BSP system.                
-* `bsp_put` - Sends data to another processor using registered variables.         
 * [`bsp_hpput`](bsp_hpput) - Unbuffered version of `bsp_put`, performed immediately.         
 * [`bsp_time`](bsp_time) - Returns the elapsed (wall)time in seconds.                                          
 
 ***
 
 ### Primitives planned for future releases
+* `bsp_put` - Sends data to another processor using registered variables.         
 * `bsp_get` - Obtain data from another processor using registered variables
 * `bsp_hpget` - Unbuffered version of `bsp_get`, performed immediately.
 * `bsp_abort` - Aborts the execution with an error message
