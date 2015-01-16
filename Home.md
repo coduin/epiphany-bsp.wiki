@@ -20,8 +20,8 @@ to the Epiphany SDK.
 
 # Resources
 
-* [Getting Started][1]
 * [BSP Model][2]
+* [Getting Started With EBSP][1]
 * [Minimal Example][3]
 * [API Reference][4]
 
