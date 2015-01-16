@@ -26,11 +26,16 @@ Unbuffered variant of `bsp_put`. This writes data to a remote processor from a l
 ```C
 int main(int argc, char** argv)
 {
+    bsp_begin();
+    int s = bsp_pid();
+    int n = bsp_nprocs();
+
     int* a = (int*)0x4000;
     bsp_push_reg(a, sizeof(int));
     bsp_sync();
 
-    bsp_hpput(0, (void*)0x4000, (void*)0x4000), 0, sizeof(int));
+    int data = s * s;
+    bsp_hpput((s + 1) % n, &data, (void*)0x4000), 0, sizeof(int));
 
     ...
 
@@ -39,3 +44,5 @@ int main(int argc, char** argv)
     return 0;
 }
 ```
+
+Writes `s * s` to the variable `a` on the 'next' core.
