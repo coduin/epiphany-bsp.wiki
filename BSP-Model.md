@@ -18,8 +18,9 @@ Where h_p denotes the number of words received or sent by processor p. Similarly
 
     T = sum_{supersteps i} (w_i + g * h_i + l)
 
-The BSP model has gained significant interest in the last couple of years. Most notably because Google has adopted the model and has developed some technologies based on BSP such as MapReduce and Pregel. The standard for BSP implementations is BSPlib which will be discussed in more detail when we introduce the library later in this report. Modern implementations of the BSP model include BSPonMPI, which simulates the BSP model on top of MPI, and MulticoreBSP, which provides a BSP implementation for shared-memory multi-core computers.
+The BSP model has gained significant interest in the last couple of years. Most notably because Google has adopted the model and has developed some technologies based on BSP such as MapReduce and Pregel. The standard for BSP implementations is [BSPLib][2]. Modern implementations of the BSP model include BSPonMPI, which simulates the BSP model on top of MPI, and MulticoreBSP, which provides a BSP implementation for shared-memory multi-core computers.
 
 For a more detailed introduction on the BSP model, as well as a large number of examples of BSP programs we refer to the [introductory textbook on BSP and MPI][1] by Rob Bisseling.
 
 [1]: http://ukcatalogue.oup.com/product/9780198529392.do
+[2]: http://www.bsp-worldwide.org/
