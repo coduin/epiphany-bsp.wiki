@@ -20,7 +20,7 @@ int main(int argc, char** argv)
     ...
     bsp_push_reg(a, sizeof(int));
     bsp_sync();
-
+    ...
     return 0;
 }
 ```
