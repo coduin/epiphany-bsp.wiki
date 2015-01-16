@@ -1,7 +1,7 @@
 ## [Home](Home)
 
 [BSP Model](BSP-Model)  
-[Getting Started](Getting-Started)  
+[Getting Started With EBSP](Getting-Started)  
 [Minimal Example](Minimal-Example)  
 
 ## [API Reference](API-Reference)
