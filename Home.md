@@ -7,7 +7,7 @@ computations and non-blocking communication. A (barrier)
 synchronisation at the end of such a step is used to guarantee
 occurance of all communications within a step.
 
-This library (eBSP) provides an implementation of the model on top of the Epiphany SDK (eSDK). 
+This library (EBSP) provides an implementation of the model on top of the Epiphany SDK (ESDK). 
 This allows the BSP computing model to be used with the Epiphany
 architecture developed by [Adapteva](http://www.adapteva.com).
 In particular this library has been implemented and tested on the 
