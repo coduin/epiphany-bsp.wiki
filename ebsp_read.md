@@ -6,12 +6,12 @@
 void ebsp_read(int pid, void* src, void* dst, int nbytes);
 ```
 
-This writes data from the host processor to the co-processor. This can be useful for distributing initial data, or when dividing work between the host and the Epiphany.
+This reads data from the co-processor to the host processor. This can be useful for obtaining results, or for debugging purposes.
 
 ### Parameters
 
  *  `pid`: The identifier of the sending core.
- *  `src`: The destination to write from, local to the sending core. (e.g. `0x2000`)
+ *  `src`: The destination to read from, local to the sending core. (e.g. `0x2000`)
  *  `dst`: Memory buffer to write to, local to the host.
  *  `nbytes`: Amount of data to read in bytes.
 
