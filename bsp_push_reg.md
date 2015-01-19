@@ -8,6 +8,8 @@ int bsp_push_reg(const void* variable, const int nbytes)
 
 Registers a new variable to the BSP system. Only one registration is allowed in any superstep, and a registration should always be followed by a call to [`bsp_sync`](bsp_sync).
 
+The system maintains a stack of registered variables. Any variables defined in the same superstep are identified with eachother.
+
 ### Parameters
 
  * `variable`: The (local) memory location of the variable.
