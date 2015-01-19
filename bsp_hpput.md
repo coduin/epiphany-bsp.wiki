@@ -35,7 +35,7 @@ int main(int argc, char** argv)
     bsp_sync();
 
     int data = s * s;
-    bsp_hpput((s + 1) % n, &data, (void*)0x4000), 0, sizeof(int));
+    bsp_hpput((s + 1) % n, &data, (void*)0x4000, 0, sizeof(int));
 
     ...
 
