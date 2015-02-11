@@ -7,8 +7,8 @@
 * [ ] `malloc`-esque memory management tool.
 
 ## 0.2
-* [ ] Buffered memory
-* [ ] A number of examples.
+* [ ] Buffered communication
+* [ ] A number of non-trivial examples.
 * [ ] A number of extra primitives
 
 ## 0.3
