@@ -2,14 +2,19 @@
 
 ## 0.1
 
-* [ ] Minimal subset of BSP model, sufficient for simple programs.
-* [ ] A number of examples.
+* [x] Minimal subset of BSP model, sufficient for simple programs.
+* [x] A working example.
 * [ ] `malloc`-esque memory management tool.
 
 ## 0.2
 * [ ] Buffered memory
+* [ ] A number of examples.
 * [ ] A number of extra primitives
-...
 
 ## 0.3
 * [ ] BSP message passing
+* [ ] Some debug tools
+
+## 1.0
+* [ ] All BSP primitives implemented
+* [ ] Complete documentation
