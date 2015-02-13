@@ -12,6 +12,7 @@ And change directory
 
 To build the library run
 
+    mkdir bin bin/host bin/lib bin/e
     make
 
 To see the examples run
