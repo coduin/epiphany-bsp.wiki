@@ -18,6 +18,7 @@ To build the library run
 To see the examples run
 
     cd examples
+    mkdir bin
     make
     ./bin/host_hello
 
