@@ -28,9 +28,9 @@
 
 # EBSP Extensions
 
-* [`ebsp_spmd`](ebsp_spmd) - Start the SPMD part on the Epiphany 
+* [`ebsp_spmd`](ebsp_spmd) - Start the SPMD part on an Epiphany core
 * [`ebsp_read`](ebsp_read) - Read from an Epiphany core to the host 
 * [`ebsp_write`](ebsp_write) - Write from the host to an Epiphany core
-* [`ebsp_message`](ebsp_message) - Uses `printf` syntax to output messages to stdout from an Epiphany core
+* [`ebsp_message`](ebsp_message) - Output messages from an Epiphany core
 * [`ebsp_set_sync_callback`](ebsp_set_sync_callback) - Set callback on `bsp_sync`
 * [`ebsp_set_end_callback`](ebsp_set_end_callback) - Set callback at the end of `ebsp_spmd`
