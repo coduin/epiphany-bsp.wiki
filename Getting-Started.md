@@ -12,13 +12,11 @@ And change directory
 
 To build the library run
 
-    mkdir bin bin/host bin/lib bin/e
     make
 
-To see the examples run
+To see and run the examples run e.g.
 
     cd examples
-    mkdir bin
     make
     ./bin/host_hello
 
