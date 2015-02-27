@@ -2,8 +2,7 @@
 
 [BSP Model](BSP-Model)  
 [Getting Started With EBSP](Getting-Started)  
-[Minimal Example](Minimal-Example)  
-[Roadmap](Roadmap)  
+[Minimal Example](Minimal-Example)
 
 ## [API Reference](API-Reference)
 
