@@ -19,4 +19,6 @@
 [ebsp_spmd](ebsp_spmd)  
 [ebsp_read](ebsp_read)  
 [ebsp_write](ebsp_write)  
-
+[ebsp_message](ebsp_message)
+[ebsp_set_sync_callback](ebsp_set_sync_callback)
+[ebsp_set_end_callback](ebsp_set_end_callback)
