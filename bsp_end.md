@@ -7,12 +7,12 @@ int bsp_end()
 ```
 
 - On the host: Finalizes the BSP program and the connection to the Epiphany core, and cleans up the system.
-- On the coprocessor: Performs a `bsp_sync()` and sets execution state to `ready'.
+- On the coprocessor: Performs a `bsp_sync()` and finishes execution.
 
 
 ### Returns
 
- *  `flag`: An integer indicating whether the function finished executing correctly.
+ *  An integer indicating whether the function finished executing correctly (0 on failure).
 
 ### Example
 
