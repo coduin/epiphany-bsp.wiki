@@ -26,8 +26,8 @@ A large number of algorithms have already been implemented using the BSP model. 
 
 <table>
     <tr>
-        <td>Problem</td>
-        <td>BSP complexity</td>
+        <th>Problem</th>
+        <th>BSP complexity</th>
     </tr>
     <tr>
         <td>Matrix multiplication</td>
