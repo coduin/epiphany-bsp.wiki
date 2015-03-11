@@ -18,7 +18,7 @@ Initializes the BSP system. This function sets up all the BSP variables and load
 
 ### Returns
 
- *  An integer indicating whether the function finished executing correctly.
+ *  An integer indicating whether the function finished executing correctly (0 on failure).
 
 ### Example
 
