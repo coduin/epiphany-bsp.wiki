@@ -22,5 +22,35 @@ The BSP model has gained significant interest in the last couple of years. Most 
 
 For a more detailed introduction on the BSP model, as well as a large number of examples of BSP programs we refer to the [introductory textbook on BSP and MPI][1] by Rob Bisseling.
 
+A large number of algorithms have already been implemented using the BSP model. Some of them with their associated cost function are listed below:
+
+<table>
+    <tr>
+        <td>Problem</td>
+        <td>BSP complexity</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+    </tr>
+</table>
+(McColl 1998 "Foundations of Time-Critical Scalable Computing")
+
 [1]: http://ukcatalogue.oup.com/product/9780198529392.do
 [2]: http://www.bsp-worldwide.org/
