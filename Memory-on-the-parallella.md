@@ -1,10 +1,14 @@
-This document tries to take away any confusion about the different types of memory available on the epiphany and explain all the terminology.
+This page is **not** meant for those who only want to use the BSP library to program on the Parallella. It is meant for people who want to understand the different types of memory that are available on the Parallella.
+
+This page tries to take away any confusion about the different types of memory available for the epiphany cores and explain the terminology that is being used in the community.
 
 An epiphany core is sometimes referred to as a **mesh node** since the network of cores is called a **mesh network**.
 
 # Memory Types
 The epiphany cores have access to two types of memory.
 Both types can be accessed directly (i.e. dereferencing a pointer).
+
+All addresses shown below are the ones used by the Epiphany cores. They can **not** be used directly by the ARM processor.
 
 ## Internal memory
 **Size**: 32KB (`0x8000`) per core
@@ -69,18 +73,36 @@ causes this region to be corrupted if one uses any C function that uses malloc i
 
         **Contents**: is meant to be divided in 512KB for each core (`16 * 512KB = 8MB`) and then used for `malloc` but this does **not** currently work. Instead `malloc` returns addresses from `shared_dram`
 
-# Using the memory
-All types of memory can be accessed directly by for example dereferencing a pointer to an address.
+# Accessing the memory from the Epiphany cores
+
+## Normal access
+All types of memory can be accessed by for example dereferencing a pointer to an address.
 If one does not want to hardcode addresses, **section labels** can be used to put data in certain sections, in the following way:
 
 ```C
-char my_char; //internal memory
+//Internal memory
+char my_char; //normal method
+char *my_other_char = (char*)0x6000; //hardcoding addresses
+
+//External memory using section labels
 int my_integer SECTION("shared_dram"); //section at 0x8f000000
 float my_float SECTION("heap_dram"); //section at 0x8f800000
+//External memory using hardcoded addresses
+int *my_other_integer = (int*)0x8f000000;
+float *my_other_float = (float*)0x8f800000;
 ```
 
-# DMA engine
+If one wants to read or write to another core's memory, the ESDK functions `e_read` and `e_write` can be used, which will compute the correct address (of the form `0x???00000 + offset`) and memcpy the data.
+
+## DMA Engine
+
 TODO
+
+# Accessing the memory from the ARM processor
+One can use `e_read` and `e_write` ESDK functions in order to write to the internal memory of each core.
+
+To write to external memory, one has to use `e_alloc` to "allocate" external memory. This function does not actually **allocate** memory (it is already there), it _only_ gives you a `e_mem_t` struct that allows you to access the memory with `e_read` and `e_write` calls.
+The `offset` that you pass to `e_alloc` will be an offset from `0x8e000000`, meaning an offset of `0x01000000` will give you access to the external memory at `0x8e000000 + 0x01000000 = 0x8f000000 (shared_dram)` as seen from the epiphany. Subsequent offsets can then be added on top of this in `e_read` and `e_write` calls.
 
 # Memory speed
 TODO
