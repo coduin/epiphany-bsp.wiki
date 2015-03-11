@@ -10,7 +10,7 @@ Denotes the end of a superstep and resolves all outstanding communication and re
 
 ### Returns
 
- *  `flag`: An integer indicating whether the function finished executing correctly.
+ *  An integer indicating whether the function finished executing correctly (0 on failure).
 
 ### Example
 
