@@ -10,7 +10,7 @@ Starts the EBSP program on the initialized cores.
 
 ### Returns
 
- *  `flag`: An integer indicating whether the function finished executing correctly.
+ *  An integer indicating whether the function finished executing correctly.
 
 ### Example
 
