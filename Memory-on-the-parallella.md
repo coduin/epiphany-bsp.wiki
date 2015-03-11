@@ -96,7 +96,9 @@ If one wants to read or write to another core's memory, the ESDK functions `e_re
 
 ## DMA Engine
 
-TODO
+Each epiphany processor contains a _DMA engine_ which can be used to transfer data.
+The advantage of the DMA engine over normal memory access is that the DMA engine can transfer data **while the CPU does other things**. There are **two DMA channels**, meaning that two pairs of source/destination addresses can be set and the CPU can continue while the DMA engine is transfering data. This source and destination addresses can even _both be pointing at other cores' internal memory_.
+To use the DMA engine one can use the `e_dma_xxx` functions from the ESDK.
 
 # Accessing the memory from the ARM processor
 One can use `e_read` and `e_write` ESDK functions in order to write to the internal memory of each core.
