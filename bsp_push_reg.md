@@ -17,7 +17,7 @@ The system maintains a stack of registered variables. Any variables defined in t
 
 ### Returns
 
- *  `flag`: An integer indicating whether the function finished executing correctly.
+ *  An integer indicating whether the function finished executing correctly (0 on failure).
 
 ### Example
 
