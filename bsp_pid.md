@@ -6,7 +6,7 @@
 int bsp_pid()
 ```
 
-Obtain the identifier for the running core.
+Obtain the identifier for the running core. The identifier is an integer between 0 and `bsp_nprocs()-1` (inclusive)
 
 ### Returns
 
