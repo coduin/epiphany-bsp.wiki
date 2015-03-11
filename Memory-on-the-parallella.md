@@ -71,14 +71,13 @@ causes this region to be corrupted if one uses any C function that uses malloc i
 
 # Using the memory
 All types of memory can be accessed directly by for example dereferencing a pointer to an address.
-If one does not want to hardcode addresses, **section labels** can be used to put data in certain sections.
-In the following example, `my_char` is stored in internal memory, `my_integer` is stored in the section at `0x8f000000` and `my_float` is stored in the section at `0x8f800000`.
+If one does not want to hardcode addresses, **section labels** can be used to put data in certain sections, in the following way:
 
-> `char my_char;`
->
-> `int my_integer SECTION("shared_dram");`
->
-> `float my_float SECTION("heap_dram");`
+```C
+char my_char; //internal memory
+int my_integer SECTION("shared_dram"); //section at 0x8f000000
+float my_float SECTION("heap_dram"); //section at 0x8f800000
+```
 
 # DMA engine
 TODO
