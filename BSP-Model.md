@@ -30,24 +30,56 @@ A large number of algorithms have already been implemented using the BSP model. 
         <td>BSP complexity</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Matrix multiplication</td>
+        <td>n^3/p + (n^2/p^(2/3))*g + l</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Sorting</td>
+        <td>(n log n)/p + (n/p)*g + l</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Fast Fourier Transform</td>
+        <td>(n log n)/p + (n/p)*g + l</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>LU Decomposition</td>
+        <td>n^3/p + (n^2/p^(1/2))*g + p^(1/2)*l</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>Cholesky Factorisation</td>
+        <td>n^3/p + (n^2/p^(1/2))*g + p^(1/2)*l</td>
+    </tr>
+    <tr>
+        <td>Algebraic Path Problem (Shortest Paths)</td>
+        <td>n^3/p + (n^2/p^(1/2))*g + p^(1/2)*l</td>
+    </tr>
+    <tr>
+        <td>Triangular Solver</td>
+        <td>n^2/p + n*g + p*l</td>
+    </tr>
+    <tr>
+        <td>String Edit Problem</td>
+        <td>n^2/p + n*g + p*l</td>
+    </tr>
+    <tr>
+        <td>Dense Matrix-Vector Multiplication</td>
+        <td>n^2/p + (n/p^(1/2))*g+l</td>
+    </tr>
+    <tr>
+        <td>Sparse Matrix-Vector Multiplication (2D grid)</td>
+        <td>n/p + (n/p)^(1/2)*g+l</td>
+    </tr>
+    <tr>
+        <td>Sparse Matrix-Vector Multiplication (3D grid)</td>
+        <td>n/p + (n/p)^(2/3)*g+l</td>
+    </tr>
+    <tr>
+        <td>Sparse Matrix-Vector Multiplication (random)</td>
+        <td>n/p + (n/p)*g+l</td>
+    </tr>
+    <tr>
+        <td>List Ranking</td>
+        <td>n/p + (n/p)*g+(log p)*l</td>
     </tr>
 </table>
 (McColl 1998 "Foundations of Time-Critical Scalable Computing")
