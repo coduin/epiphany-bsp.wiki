@@ -1,11 +1,11 @@
-This page is **not** meant for those who only want to use the BSP library to program on the Parallella. It is meant for people who want to understand the different types of memory that are available on the Parallella.
+This page is meant for people who want to understand the different types of memory that are available on the Parallella. It is **not** needed for those who only want to use the BSP library.
 
-This page tries to take away any confusion about the different types of memory available for the epiphany cores and explain the terminology that is being used in the community.
+This page tries to take away any confusion about the different types of memory available for the Epiphany cores and explain the terminology that is being used in the community.
 
-An epiphany core is sometimes referred to as a **mesh node** since the network of cores is called a **mesh network**.
+An Epiphany core is sometimes referred to as a **mesh node** since the network of cores is called a **mesh network**.
 
 # Memory Types
-The epiphany cores have access to two types of memory.
+The Epiphany cores have access to two types of memory.
 Both types can be accessed directly (i.e. dereferencing a pointer).
 
 All addresses shown below are the ones used by the Epiphany cores. They can **not** be used directly by the ARM processor.
@@ -96,7 +96,7 @@ If one wants to read or write to another core's memory, the ESDK functions `e_re
 
 ## DMA Engine
 
-Each epiphany processor contains a _DMA engine_ which can be used to transfer data.
+Each Epiphany processor contains a _DMA engine_ which can be used to transfer data.
 The advantage of the DMA engine over normal memory access is that the DMA engine is **faster** and can transfer data **while the CPU does other things**. There are **two DMA channels**, meaning that two pairs of source/destination addresses can be set and the CPU can continue while the DMA engine is transfering data. This source and destination addresses can even _both be pointing at other cores' internal memory_.
 To use the DMA engine one can use the `e_dma_xxx` functions from the ESDK.
 
@@ -104,7 +104,7 @@ To use the DMA engine one can use the `e_dma_xxx` functions from the ESDK.
 One can use `e_read` and `e_write` ESDK functions in order to write to the internal memory of each core.
 
 To write to external memory, one has to use `e_alloc` to "allocate" external memory. This function does not actually **allocate** memory (it is already there), it _only_ gives you a `e_mem_t` struct that allows you to access the memory with `e_read` and `e_write` calls.
-The `offset` that you pass to `e_alloc` will be an offset from `0x8e000000`, meaning an offset of `0x01000000` will give you access to the external memory at `0x8e000000 + 0x01000000 = 0x8f000000 (shared_dram)` as seen from the epiphany. Subsequent offsets can then be added on top of this in `e_read` and `e_write` calls.
+The `offset` that you pass to `e_alloc` will be an offset from `0x8e000000`, meaning an offset of `0x01000000` will give you access to the external memory at `0x8e000000 + 0x01000000 = 0x8f000000 (shared_dram)` as seen from the Epiphany. Subsequent offsets can then be added on top of this in `e_read` and `e_write` calls.
 
 # Memory speed
 This benchmark data has been taken from
