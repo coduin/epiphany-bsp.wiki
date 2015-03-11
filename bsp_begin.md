@@ -14,7 +14,7 @@ Sets up the BSP system to run on `nprocs` cores.
 
 ### Returns
 
- *  `flag`: An integer indicating whether the function finished executing correctly.
+ *  An integer indicating whether the function finished executing correctly.
 
 ### Example
 
