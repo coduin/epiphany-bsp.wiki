@@ -97,7 +97,7 @@ If one wants to read or write to another core's memory, the ESDK functions `e_re
 ## DMA Engine
 
 Each epiphany processor contains a _DMA engine_ which can be used to transfer data.
-The advantage of the DMA engine over normal memory access is that the DMA engine can transfer data **while the CPU does other things**. There are **two DMA channels**, meaning that two pairs of source/destination addresses can be set and the CPU can continue while the DMA engine is transfering data. This source and destination addresses can even _both be pointing at other cores' internal memory_.
+The advantage of the DMA engine over normal memory access is that the DMA engine is **faster** and can transfer data **while the CPU does other things**. There are **two DMA channels**, meaning that two pairs of source/destination addresses can be set and the CPU can continue while the DMA engine is transfering data. This source and destination addresses can even _both be pointing at other cores' internal memory_.
 To use the DMA engine one can use the `e_dma_xxx` functions from the ESDK.
 
 # Accessing the memory from the ARM processor
@@ -107,4 +107,26 @@ To write to external memory, one has to use `e_alloc` to "allocate" external mem
 The `offset` that you pass to `e_alloc` will be an offset from `0x8e000000`, meaning an offset of `0x01000000` will give you access to the external memory at `0x8e000000 + 0x01000000 = 0x8f000000 (shared_dram)` as seen from the epiphany. Subsequent offsets can then be added on top of this in `e_read` and `e_write` calls.
 
 # Memory speed
-TODO
+This benchmark data has been taken from
+https://parallella.org/forums/viewtopic.php?f=23&t=307&sid=773cf3c3fc58f303645cfe0a684965a7
+```
+SRAM = Internal memory
+ERAM = External memory
+
+Host -> SRAM: Write speed =   14.62 MBps
+Host <- SRAM: Read speed  =   17.85 MBps
+Host -> ERAM: Write speed =  100.71 MBps
+Host <- ERAM: Read speed  =  135.42 MBps
+
+Using memcpy:
+Core -> SRAM: Write speed =  504.09 MBps clocks = 9299
+Core <- SRAM: Read speed  =  115.65 MBps clocks = 40531
+Core -> ERAM: Write speed =  142.99 MBps clocks = 32782
+Core <- ERAM: Read speed  =    4.19 MBps clocks = 1119132
+
+Using DMA:
+Core -> SRAM: Write speed = 1949.88 MBps clocks = 2404
+Core <- SRAM: Read speed  =  480.82 MBps clocks = 9749
+Core -> ERAM: Write speed =  493.21 MBps clocks = 9504
+Core <- ERAM: Read speed  =  154.52 MBps clocks = 30336
+```
