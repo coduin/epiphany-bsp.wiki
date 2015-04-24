@@ -23,9 +23,7 @@ to the Epiphany SDK.
 * [BSP Model][1]
 * [Getting Started With EBSP][2]
 * [Minimal Example][3]
-* [API Reference][4]
 
 [1]: BSP-Model          "Wiki: BSP Model"
 [2]: Getting-Started    "Wiki: Getting Started"
 [3]: Minimal-Example    "Wiki: Minimal Example"
-[4]: API-Reference      "Wiki: API Reference"
