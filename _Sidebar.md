@@ -5,8 +5,4 @@
 [Minimal Example](Minimal-Example)  
 [Memory on the parallella](Memory-on-the-parallella)
 
-## [API Reference](API-Reference)
-
-[ebsp_spmd](ebsp_spmd)  
-[ebsp_read](ebsp_read)  
-[ebsp_write](ebsp_write)
+## [API Reference](http://codu.in/ebsp/docs/)
