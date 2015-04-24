@@ -6,9 +6,6 @@
 
 ## [API Reference](API-Reference)
 
-[bsp_init](bsp_init)  
-[bsp_begin](bsp_begin)  
-[bsp_end](bsp_end)  
 [bsp_pid](bsp_pid)  
 [bsp_nprocs](bsp_nprocs)  
 [bsp_sync](bsp_sync)  
