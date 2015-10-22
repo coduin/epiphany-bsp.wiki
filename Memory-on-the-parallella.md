@@ -1,3 +1,7 @@
+This page has been moved to the [EBSP documetation](http://codu.in/ebsp/docs/) under **Parallella Memory Details**.
+
+***
+
 This page is meant for people who want to understand the different types of memory that are available on the Parallella. It does not contain required knowledge for those who only want to use the BSP library.
 
 This page tries to take away any confusion about the different types of memory available for the Epiphany cores and explain the terminology that is being used in the community.
