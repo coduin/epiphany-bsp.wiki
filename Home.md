@@ -1,3 +1,7 @@
+This page has been moved to the [EBSP documetation](http://codu.in/ebsp/docs/)
+
+***
+
 The [Bulk Synchronous Parallel (BSP)](http://en.wikipedia.org/wiki/Bulk_synchronous_parallel)
 computing model is a model for designing parallel algorithms. It provides
 a description of how parallel computation should be 
