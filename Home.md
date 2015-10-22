@@ -1,0 +1,1 @@
+The contents of this wiki have been moved to the [EBSP documetation](http://codu.in/ebsp/docs/)
