@@ -1,4 +1,4 @@
-This page has been moved to the [EBSP documetation](http://codu.in/ebsp/docs/) under **Parallella Memory Details**.
+This page has been moved to the [EBSP documentation](http://codu.in/ebsp/docs/) under **Parallella Memory Details**.
 
 ***
 
